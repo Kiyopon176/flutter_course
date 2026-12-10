@@ -1,0 +1,236 @@
+{
+  "info": {
+    "name": "Shelf Life (Lab 2)",
+    "description": "Every request the app makes. Screenshot each response into docs/postman/. Set the collection variable mockapiHost to your MockAPI project host (no scheme) before sending.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "mockapiHost",
+      "value": "REPLACE_WITH_YOUR_PROJECT.mockapi.io"
+    }
+  ],
+  "item": [
+    {
+      "name": "Catalogue — Open Library",
+      "item": [
+        {
+          "name": "openlibrary_search",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://openlibrary.org/search.json?q=dune&subject=science_fiction&fields=key,title,author_name,first_publish_year,cover_i,number_of_pages_median,ratings_average,edition_count&limit=30",
+            "description": "Search through the API's own query (R22)."
+          }
+        },
+        {
+          "name": "openlibrary_work",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://openlibrary.org/works/OL893414W.json",
+            "description": "Detail with nested objects: authors[].author.key, links[], description."
+          }
+        },
+        {
+          "name": "openlibrary_404",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://openlibrary.org/works/OL0000000000W.json",
+            "description": "A real 404 → NotFoundException."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Shelf — MockAPI (CRUD)",
+      "item": [
+        {
+          "name": "mockapi_list",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://{{mockapiHost}}/api/v1/shelf",
+            "description": ""
+          }
+        },
+        {
+          "name": "mockapi_create",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://{{mockapiHost}}/api/v1/shelf",
+            "description": "Expect 201 Created.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"workKey\": \"OL893414W\",\n  \"title\": \"Dune\",\n  \"author\": \"Frank Herbert\",\n  \"status\": \"reading\",\n  \"pagesRead\": 120,\n  \"totalPages\": 412,\n  \"rating\": null,\n  \"review\": null,\n  \"startedOn\": \"2026-12-01\",\n  \"finishedOn\": null\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "mockapi_get",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://{{mockapiHost}}/api/v1/shelf/1",
+            "description": ""
+          }
+        },
+        {
+          "name": "mockapi_update",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://{{mockapiHost}}/api/v1/shelf/1",
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"workKey\": \"OL893414W\",\n  \"title\": \"Dune\",\n  \"author\": \"Frank Herbert\",\n  \"status\": \"finished\",\n  \"pagesRead\": 412,\n  \"totalPages\": 412,\n  \"rating\": 5,\n  \"review\": \"The spice must flow.\",\n  \"startedOn\": \"2026-12-01\",\n  \"finishedOn\": \"2026-12-09\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "mockapi_delete",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://{{mockapiHost}}/api/v1/shelf/1",
+            "description": "Expect 200."
+          }
+        },
+        {
+          "name": "mockapi_404",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://{{mockapiHost}}/api/v1/shelf/999999",
+            "description": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sign-in — dummyjson",
+      "item": [
+        {
+          "name": "dummyjson_login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://dummyjson.com/auth/login",
+            "description": "Blur the accessToken in the screenshot.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"emilys\",\n  \"password\": \"emilyspass\",\n  \"expiresInMins\": 60\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "dummyjson_login_400",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://dummyjson.com/auth/login",
+            "description": "Server error message shown on the login screen.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"emilys\",\n  \"password\": \"wrong\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

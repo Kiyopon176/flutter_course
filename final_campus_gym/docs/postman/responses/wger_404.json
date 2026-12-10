@@ -1,0 +1,5 @@
+// GET https://wger.de/api/v2/exerciseinfo/9999999/
+// HTTP 404
+{
+  "detail": "No Exercise matches the given query."
+}

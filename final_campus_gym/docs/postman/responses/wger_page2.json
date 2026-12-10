@@ -1,0 +1,932 @@
+// GET https://wger.de/api/v2/exerciseinfo/?limit=20&offset=20
+// HTTP 200
+{
+  "count": 982,
+  "next": "https://wger.de/api/v2/exerciseinfo/?limit=20&offset=40",
+  "previous": "https://wger.de/api/v2/exerciseinfo/?limit=20",
+  "results": [
+    {
+      "id": 84,
+      "uuid": "2f0ddf9a-f520-4c55-8883-f0d4a789f481",
+      "created": "2023-08-06T10:17:17.422900+02:00",
+      "last_update": "2024-01-17T11:39:54.767284+01:00",
+      "last_update_global": "2026-10-24T15:57:27.339276+02:00",
+      "category": {
+        "id": 12,
+        "name": "Back"
+      },
+      "muscles": [
+        {
+          "id": 12,
+          "name": "Latissimus dorsi",
+          "name_en": "Lats",
+          "is_front": false,
+          "image_url_main": "https://wger.de/static/images/muscles/main/muscle-12.6a5de7a0e373.svg",
+          "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-12.974a8c6def63.svg"
+        }
+      ],
+      "muscles_secondary": [
+        {
+          "id": 2,
+          "name": "Anterior deltoid",
+          "name_en": "Shoulders",
+          "is_front": true,
+          "image_url_main": "https://wger.de/static/images/muscles/main/muscle-2.e1e1205a3202.svg",
+          "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-2.74ea636ad97b.svg"
+        },
+        {
+          "id": 1,
+          "name": "Biceps brachii",
+          "name_en": "Biceps",
+          "is_front": true,
+          "image_url_main": "https://wger.de/static/images/muscles/main/muscle-1.8790f8a0b3b9.svg",
+          "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-1.e08c58a194b9.svg"
+        }
+      ],
+      "equipment": [
+        {
+          "id": 1,
+          "name": "Barbell"
+        }
+      ],
+      "license": {
+        "id": 1,
+        "full_name": " Creative Commons Attribution Share Alike 3",
+        "short_name": "CC-BY-SA 3",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+      },
+      "license_author": "wger.de",
+      "images": [
+        {
+          "id": 91,
+          "uuid": "c74c43a5-da29-443d-895c-2900b5591cd2",
+          "exercise": 84,
+          "exercise_uuid": "2f0ddf9a-f520-4c55-8883-f0d4a789f481",
+          "image": "https://wger.de/media/exercise-images/110/Reverse-grip-bent-over-rows-1.png",
+          "thumbnails": {
+            "small": "https://wger.de/media/exercise-images/110/Reverse-grip-bent-over-rows-1.png.200x200_q85.jpg",
+            "medium": "https://wger.de/media/exercise-images/110/Reverse-grip-bent-over-rows-1.png.400x400_q85.jpg"
+          },
+          "is_main": true,
+          "style": "1",
+          "license": 1,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "Everkinetic",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [],
+          "is_ai_generated": false
+        },
+        {
+          "id": 92,
+          "uuid": "3c774680-b68c-4b1c-a150-4858783661c7",
+          "exercise": 84,
+          "exercise_uuid": "2f0ddf9a-f520-4c55-8883-f0d4a789f481",
+          "image": "https://wger.de/media/exercise-images/110/Reverse-grip-bent-over-rows-2.png",
+          "thumbnails": {
+            "small": "https://wger.de/media/exercise-images/110/Reverse-grip-bent-over-rows-2.png.200x200_q85.jpg",
+            "medium": "https://wger.de/media/exercise-images/110/Reverse-grip-bent-over-rows-2.png.400x400_q85.jpg"
+          },
+          "is_main": false,
+          "style": "1",
+          "license": 1,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "Everkinetic",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [],
+          "is_ai_generated": false
+        }
+      ],
+      "translations": [
+        {
+          "id": 110,
+          "uuid": "77688310-f2cf-4d37-a854-dca906387be7",
+          "name": "Bent Over Rowing Reverse",
+          "exercise": 84,
+          "description": "<p>The same as <em>regular</em> rowing, but holding a reversed grip (your palms pointing forwards):</p>\n<p>Grab the barbell with a wide grIp (slightly more than shoulder wide) and lean forward. Your upper body is not quite parallel to the floor, but forms a slight angle. The chest's out during the whole exercise.</p>\n<p>Pull now the barbell with a fast movement towards your belly button, not further up. Go slowly down to the initial position. Don't swing with your body and keep your arms next to your body.</p>\n",
+          "description_source": "The same as *regular* rowing, but holding a reversed grip (your palms pointing forwards):\n\nGrab the barbell with a wide grIp (slightly more than shoulder wide) and lean forward. Your upper body is not quite parallel to the floor, but forms a slight angle. The chest's out during the whole exercise.\n\nPull now the barbell with a fast movement towards your belly button, not further up. Go slowly down to the initial position. Don't swing with your body and keep your arms next to your body.",
+          "created": "2023-08-06T10:17:17.349574+02:00",
+          "language": 2,
+          "aliases": [],
+          "notes": [
+            {
+              "id": 422,
+              "uuid": "4384545d-0da9-438f-a70b-a28c6b55183c",
+              "translation": 110,
+              "comment": "Keep your chest out"
+            },
+            {
+              "id": 423,
+              "uuid": "40b028c5-8034-42ba-a343-6b45035c25e0",
+              "translation": 110,
+              "comment": "Don't arch your back!"
+            },
+            {
+              "id": 424,
+              "uuid": "709b65a2-4afb-44b1-a16f-55f54f97bab7",
+              "translation": 110,
+              "comment": "Pull the weight fast"
+            },
+            {
+              "id": 425,
+              "uuid": "f010a7df-6beb-408d-8660-edf34c204328",
+              "translation": 110,
+              "comment": "Pull the weight towards your belly button, not further up"
+            }
+          ],
+          "license": 1,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "wger.de",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "wger.de"
+          ]
+        },
+        {
+          "id": 5267,
+          "uuid": "a2cf1c49-789e-4f0e-8032-175e3b89d48e",
+          "name": "Remada curvada inversa",
+          "exercise": 84,
+          "description": "<p>É a mesma remada convencional, mas com pegada invertida (palmas das mãos voltadas para a frente).</p>\n<p>Segure a barra com pegada aberta, um pouco além da largura dos ombros, e incline o tronco à frente; o tronco não fica totalmente paralelo ao chão, mas forma um leve ângulo. Mantenha o peito aberto durante todo o exercício.</p>\n<p>Puxe a barra com movimento rápido em direção ao umbigo, sem ir além disso. Desça devagar até a posição inicial. Não balance o corpo e mantenha os braços junto ao tronco.</p>\n",
+          "description_source": "É a mesma remada convencional, mas com pegada invertida (palmas das mãos voltadas para a frente).\n\nSegure a barra com pegada aberta, um pouco além da largura dos ombros, e incline o tronco à frente; o tronco não fica totalmente paralelo ao chão, mas forma um leve ângulo. Mantenha o peito aberto durante todo o exercício.\n\nPuxe a barra com movimento rápido em direção ao umbigo, sem ir além disso. Desça devagar até a posição inicial. Não balance o corpo e mantenha os braços junto ao tronco.",
+          "created": "2026-10-24T15:57:27.339250+02:00",
+          "language": 7,
+          "aliases": [],
+          "notes": [],
+          "license": 2,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "jptjptjptjpt",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "jptjptjptjpt"
+          ]
+        },
+        {
+          "id": 3689,
+          "uuid": "1295499e-f438-475e-89c1-cb1dc03611c7",
+          "name": "Remo inclinado con agarre invertido",
+          "exercise": 84,
+          "description": "<p>Igual que el remo <em>normal</em>, pero con un agarre invertido (las palmas apuntando hacia delante):</p>\n<p>Agarra la barra con un agarre amplio (algo más que la anchura de los hombros) e inclínate hacia delante. Tu tronco no queda del todo paralelo al suelo, sino que forma un ligero ángulo. El pecho permanece hacia fuera durante todo el ejercicio.</p>\n<p>Ahora tira de la barra con un movimiento rápido hacia el ombligo, no más arriba. Baja lentamente a la posición inicial. No te balancees con el cuerpo y mantén los brazos pegados al cuerpo.</p>\n",
+          "description_source": "Igual que el remo *normal*, pero con un agarre invertido (las palmas apuntando hacia delante):\n\nAgarra la barra con un agarre amplio (algo más que la anchura de los hombros) e inclínate hacia delante. Tu tronco no queda del todo paralelo al suelo, sino que forma un ligero ángulo. El pecho permanece hacia fuera durante todo el ejercicio.\n\nAhora tira de la barra con un movimiento rápido hacia el ombligo, no más arriba. Baja lentamente a la posición inicial. No te balancees con el cuerpo y mantén los brazos pegados al cuerpo.",
+          "created": "2026-06-19T17:53:04.829389+02:00",
+          "language": 4,
+          "aliases": [],
+          "notes": [],
+          "license": 2,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "wger.de",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "wger.de"
+          ]
+        },
+        {
+          "id": 4485,
+          "uuid": "99a19346-9f92-4aee-9a6a-380169e673a3",
+          "name": "Rowing penché en supination",
+          "exercise": 84,
+          "description": "<p>Identique au rowing <em>classique</em>, mais avec une prise inversée (les paumes pointant vers l'avant) :</p>\n<p>Saisissez la barre avec une prise large (un peu plus large que les épaules) et penchez-vous en avant. Votre haut du corps n'est pas tout à fait parallèle au sol, mais forme un léger angle. La poitrine reste sortie pendant tout l'exercice.</p>\n<p>Tirez maintenant la barre d'un mouvement rapide vers votre nombril, sans monter plus haut. Redescendez lentement à la position initiale. Ne donnez pas d'élan avec le corps et gardez les bras près du corps.</p>\n",
+          "description_source": "Identique au rowing *classique*, mais avec une prise inversée (les paumes pointant vers l'avant) :\n\nSaisissez la barre avec une prise large (un peu plus large que les épaules) et penchez-vous en avant. Votre haut du corps n'est pas tout à fait parallèle au sol, mais forme un léger angle. La poitrine reste sortie pendant tout l'exercice.\n\nTirez maintenant la barre d'un mouvement rapide vers votre nombril, sans monter plus haut. Redescendez lentement à la position initiale. Ne donnez pas d'élan avec le corps et gardez les bras près du corps.",
+          "created": "2026-06-19T18:43:26.453350+02:00",
+          "language": 12,
+          "aliases": [],
+          "notes": [],
+          "license": 2,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "wger.de",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "wger.de"
+          ]
+        },
+        {
+          "id": 3086,
+          "uuid": "256d6a59-2ace-4f45-8835-0ea5e3c938d0",
+          "name": "Rudern Vorgebeugt LH Reverse",
+          "exercise": 84,
+          "description": "<p>Bewegungsablauf wie beim normalen vorgebeugtem Rudern, nur die Handstellung ist <em>reverse</em>, also die Handfläche zeigen nach hinten.</p>\n<p>Greife die Langhantel mit breitem (etwas mehr als Schulterbreit)\nGriff und beuge dich nach vorne. Dabei ist der Oberkörper nicht ganz\nWaagerecht, sonder ein bisschen steiler, der Kopf schaut nach vorn und\ndie Brust is rausgestreckt.</p>\n<p>Ziehe nun das Gewicht in richtung Bauchnabel. Schwinge während der\nBewegung den Oberkörper nicht und halte die Arme dicht am Körper wenn du\nsie hochziehst. Bringe die Hantel langsam wieder nach unten</p>\n",
+          "description_source": "Bewegungsablauf wie beim normalen vorgebeugtem Rudern, nur die Handstellung ist *reverse*, also die Handfläche zeigen nach hinten.\n\nGreife die Langhantel mit breitem (etwas mehr als Schulterbreit)\nGriff und beuge dich nach vorne. Dabei ist der Oberkörper nicht ganz\nWaagerecht, sonder ein bisschen steiler, der Kopf schaut nach vorn und\ndie Brust is rausgestreckt.\n\nZiehe nun das Gewicht in richtung Bauchnabel. Schwinge während der\nBewegung den Oberkörper nicht und halte die Arme dicht am Körper wenn du\nsie hochziehst. Bringe die Hantel langsam wieder nach unten",
+          "created": "2026-04-12T13:19:44.055980+02:00",
+          "language": 1,
+          "aliases": [],
+          "notes": [],
+          "license": 2,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "admin",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "admin"
+          ]
+        },
+        {
+          "id": 5243,
+          "uuid": "3e9e6986-3c2c-43eb-a075-020e5f85341f",
+          "name": "Тяга штанги в нахилі хватом знизу",
+          "exercise": 84,
+          "description": "<p>🧎‍♂️ Вихідне положення</p>\n<ol>\n<li>Хват: Візьміться за гриф штанги зворотним хватом знизу (долоні спрямовані вперед/вгору) трохи ширше плечей</li>\n<li>Нахил корпусу: Злегка зігніть ноги в колінах і нахиліть рівний торс уперед. Корпус має бути не повністю паралельним підлозі, а утворювати невеликий кут з горизонталью</li>\n<li>Постава: Напружте м'язи кору та пресу, зафіксуйте спину абсолютно прямою та тримайте грудну клітку піднятою (випнутою вперед) протягом усього підходу</li>\n<li>Старт: Опустіть руки зі штангою суворо вниз, щоб гриф вільно звисав перед вами, створюючи початкове розтягнення найширших м'язів спини</li>\n</ol>\n<p>🏃‍♂️ Техніка виконання</p>\n<ol>\n<li>Тяга (видих): На видиху швидким, потужним рухом потягніть штангу вгору, спрямовуючи гриф строго до пупка (не піднімайте її вище до грудей)</li>\n<li>Позиція рук: Під час тяги ведіть лікті та руки максимально близько до корпусу, не розводячи їх у сторони</li>\n<li>Пікова точка (пауза): У верхній точці амплітуди максимально зведіть лопатки та зафіксуйте положення на мить, сильно статично стискаючи м'язи спини</li>\n<li>Повернення (вдих): На вдиху повільно та підконтрольно опустіть штангу по тій самій траєкторії у вихідне положення, плавно розтягуючи латисимуси</li>\n</ol>\n",
+          "description_source": "🧎‍♂️ Вихідне положення\n\n1. Хват: Візьміться за гриф штанги зворотним хватом знизу (долоні спрямовані вперед/вгору) трохи ширше плечей\n2. Нахил корпусу: Злегка зігніть ноги в колінах і нахиліть рівний торс уперед. Корпус має бути не повністю паралельним підлозі, а утворювати невеликий кут з горизонталью\n3. Постава: Напружте м'язи кору та пресу, зафіксуйте спину абсолютно прямою та тримайте грудну клітку піднятою (випнутою вперед) протягом усього підходу\n4. Старт: Опустіть руки зі штангою суворо вниз, щоб гриф вільно звисав перед вами, створюючи початкове розтягнення найширших м'язів спини\n\n🏃‍♂️ Техніка виконання\n\n1. Тяга (видих): На видиху швидким, потужним рухом потягніть штангу вгору, спрямовуючи гриф строго до пупка (не піднімайте її вище до грудей)\n2. Позиція рук: Під час тяги ведіть лікті та руки максимально близько до корпусу, не розводячи їх у сторони\n3. Пікова точка (пауза): У верхній точці амплітуди максимально зведіть лопатки та зафіксуйте положення на мить, сильно статично стискаючи м'язи спини\n4. Повернення (вдих): На вдиху повільно та підконтрольно опустіть штангу по тій самій траєкторії у вихідне положення, плавно розтягуючи латисимуси",
+          "created": "2026-10-14T19:55:39.041985+02:00",
+          "language": 15,
+          "aliases": [
+            {
+              "id": 990,
+              "uuid": "e7c0f294-d3d6-4ded-b570-155cd0ecc12b",
+              "alias": "тяга штанги зворотним хватом"
+            },
+            {
+              "id": 991,
+              "uuid": "749e9065-b1b0-4514-b2d5-6e3f37ffcad1",
+              "alias": "тяга до пояса хватом знизу"
+            }
+          ],
+          "notes": [
+            {
+              "id": 1087,
+              "uuid": "4fc19e54-3f39-434c-bbb0-d0158a1c3a1a",
+              "translation": 5243,
+              "comment": "Повністю виключіть махи тілом (читинг). Не допомагайте собі підкидати штангу за рахунок випрямлення спини чи підсідання ніг, щоб не травмувати хребет."
+            },
+            {
+              "id": 1088,
+              "uuid": "56e150bb-07f9-4e8d-b3fb-e83fa91298ec",
+              "translation": 5243,
+              "comment": "Зворотний хват суттєво сильніше підключає до роботи біцепси рук. Слідкуйте, щоб вони не крали навантаження у спини: починайте рух із відведення ліктів назад, а руками лише утримуйте гриф."
+            }
+          ],
+          "license": 2,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "aom44ja6w@mozmail.com",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "aom44ja6w@mozmail.com"
+          ]
+        }
+      ],
+      "variation_group": "e87bd3db-75b1-44ec-8962-df2f97274109",
+      "videos": [],
+      "author_history": [
+        "wger.de"
+      ],
+      "total_authors_history": [
+        "wger.de",
+        "jptjptjptjpt",
+        "aom44ja6w@mozmail.com",
+        "admin"
+      ]
+    },
+    {
+      "id": 91,
+      "uuid": "7b99a081-6b1a-4aa5-b86a-5a935d083a35",
+      "created": "2023-08-06T10:17:17.422900+02:00",
+      "last_update": "2026-10-31T00:05:55.845058+01:00",
+      "last_update_global": "2026-11-28T00:12:34.960071+01:00",
+      "category": {
+        "id": 8,
+        "name": "Arms"
+      },
+      "muscles": [
+        {
+          "id": 1,
+          "name": "Biceps brachii",
+          "name_en": "Biceps",
+          "is_front": true,
+          "image_url_main": "https://wger.de/static/images/muscles/main/muscle-1.8790f8a0b3b9.svg",
+          "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-1.e08c58a194b9.svg"
+        }
+      ],
+      "muscles_secondary": [
+        {
+          "id": 13,
+          "name": "Brachialis",
+          "name_en": "",
+          "is_front": true,
+          "image_url_main": "https://wger.de/static/images/muscles/main/muscle-13.3fd85231b089.svg",
+          "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-13.0a7e5d52821b.svg"
+        }
+      ],
+      "equipment": [
+        {
+          "id": 1,
+          "name": "Barbell"
+        }
+      ],
+      "license": {
+        "id": 1,
+        "full_name": " Creative Commons Attribution Share Alike 3",
+        "short_name": "CC-BY-SA 3",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+      },
+      "license_author": "wger.de",
+      "images": [
+        {
+          "id": 27,
+          "uuid": "7276a19e-06d0-45ae-a2a3-569bed75686b",
+          "exercise": 91,
+          "exercise_uuid": "7b99a081-6b1a-4aa5-b86a-5a935d083a35",
+          "image": "https://wger.de/media/exercise-images/74/Bicep-curls-1.png",
+          "thumbnails": {
+            "small": "https://wger.de/media/exercise-images/74/Bicep-curls-1.png.200x200_q85.png",
+            "medium": "https://wger.de/media/exercise-images/74/Bicep-curls-1.png.400x400_q85.png"
+          },
+          "is_main": true,
+          "style": "1",
+          "license": 1,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "Everkinetic",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [],
+          "is_ai_generated": false
+        },
+        {
+          "id": 28,
+          "uuid": "c9fee9d3-0b0e-40ae-a9c7-a4033781ea3b",
+          "exercise": 91,
+          "exercise_uuid": "7b99a081-6b1a-4aa5-b86a-5a935d083a35",
+          "image": "https://wger.de/media/exercise-images/74/Bicep-curls-2.png",
+          "thumbnails": {
+            "small": "https://wger.de/media/exercise-images/74/Bicep-curls-2.png.200x200_q85.png",
+            "medium": "https://wger.de/media/exercise-images/74/Bicep-curls-2.png.400x400_q85.png"
+          },
+          "is_main": false,
+          "style": "1",
+          "license": 1,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "Everkinetic",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [],
+          "is_ai_generated": false
+        }
+      ],
+      "translations": [
+        {
+          "id": 74,
+          "uuid": "c56078d2-ae85-4524-a467-d1e143b6df1a",
+          "name": "Biceps Curls With Barbell",
+          "exercise": 91,
+          "description": "<p>Hold the Barbell shoulder-wide, the back is straight, the shoulders slightly back, the arms are streched. Bend the arms, bringing the weight up, with a fast movement. Without pausing, let down the bar with a slow and controlled movement.</p>\n<p>Don't allow your body to swing during the exercise, all work is done by the biceps, which are the only mucles that should move (pay attention to the elbows).</p>\n",
+          "description_source": "Hold the Barbell shoulder-wide, the back is straight, the shoulders slightly back, the arms are streched. Bend the arms, bringing the weight up, with a fast movement. Without pausing, let down the bar with a slow and controlled movement.\n\nDon't allow your body to swing during the exercise, all work is done by the biceps, which are the only mucles that should move (pay attention to the elbows).",
+          "created": "2023-08-06T10:17:17.349574+02:00",
+          "language": 2,
+          "aliases": [],
+          "notes": [
+            {
+              "id": 316,
+              "uuid": "60e27e25-263a-402e-963f-33d7db1d7f4d",
+              "translation": 74,
+              "comment": "Keep your upper body straight"
+            },
+            {
+              "id": 317,
+              "uuid": "2bb484b6-3d36-4441-9e40-66586bd3a0fa",
+              "translation": 74,
+              "comment": "Fluid movements with no pauses at the top or the bottom"
+            }
+          ],
+          "license": 1,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "wger.de",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "wger.de"
+          ]
+        },
+        {
+          "id": 24,
+          "uuid": "2e3fa138-3894-4f61-959a-d8966804a1a3",
+          "name": "Bizeps LH-Curls",
+          "exercise": 91,
+          "description": "<p>Halte die Hantel mit etwa schulterbreitem Griff, die Arme sind ausgestreckt. Beuge die Arme und brige die Hantel mit einer schnellen Bewegung nach oben. Ohne Pause wird das Gewicht nun kontrolliert nach unten gebracht. Beachte, dass die Bewegung nach oben schneller ist als nach unten.</p>\n<p>Während des Bewegungablaufs sollte der Körper nicht mitschwingen. Die Ellenbogen bleiben dabei immer an der Stelle.</p>\n",
+          "description_source": "Halte die Hantel mit etwa schulterbreitem Griff, die Arme sind ausgestreckt. Beuge die Arme und brige die Hantel mit einer schnellen Bewegung nach oben. Ohne Pause wird das Gewicht nun kontrolliert nach unten gebracht. Beachte, dass die Bewegung nach oben schneller ist als nach unten.\n\nWährend des Bewegungablaufs sollte der Körper nicht mitschwingen. Die Ellenbogen bleiben dabei immer an der Stelle.",
+          "created": "2023-08-06T10:17:17.349574+02:00",
+          "language": 1,
+          "aliases": [],
+          "notes": [
+            {
+              "id": 318,
+              "uuid": "8fdb1672-c2c9-47ca-a3f7-72afa28e4e5f",
+              "translation": 24,
+              "comment": "Flüssige Bewegung, keine Pausen oben oder unten"
+            }
+          ],
+          "license": 1,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "wger.de",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "wger.de"
+          ]
+        },
+        {
+          "id": 4821,
+          "uuid": "821b859d-53d6-4278-8a13-afd9d5ca9954",
+          "name": "Curl biceps à la barre",
+          "exercise": 91,
+          "description": "<p>Tenez la barre à la largeur des épaules, le dos droit, les épaules légèrement en arrière, les bras tendus. Fléchissez les bras en montant la charge d'un mouvement rapide. Sans marquer de pause, redescendez la barre d'un mouvement lent et contrôlé.</p>\n<p>Ne laissez pas votre corps se balancer pendant l'exercice : tout le travail est effectué par les biceps, qui sont les seuls muscles qui doivent bouger (faites attention aux coudes).</p>\n",
+          "description_source": "Tenez la barre à la largeur des épaules, le dos droit, les épaules légèrement en arrière, les bras tendus. Fléchissez les bras en montant la charge d'un mouvement rapide. Sans marquer de pause, redescendez la barre d'un mouvement lent et contrôlé.\n\nNe laissez pas votre corps se balancer pendant l'exercice : tout le travail est effectué par les biceps, qui sont les seuls muscles qui doivent bouger (faites attention aux coudes).",
+          "created": "2026-06-19T18:46:19.725849+02:00",
+          "language": 12,
+          "aliases": [],
+          "notes": [],
+          "license": 2,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "wger.de",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "wger.de"
+          ]
+        },
+        {
+          "id": 2617,
+          "uuid": "5fa2f2e3-bc3d-4c3f-9af1-ff060aebdc25",
+          "name": "Curl con barra",
+          "exercise": 91,
+          "description": "<p>Sostén la barra a la anchura de los hombros, con la espalda recta, los hombros ligeramente hacia atrás y los brazos estirados. Flexiona los brazos y levanta la pesa con un movimiento rápido. Sin pausa, baja la barra con un movimiento lento y controlado.\nNo balancees el cuerpo durante el ejercicio; todo el trabajo lo realizan los bíceps, que son los únicos músculos que deben moverse (presta atención a los codos).</p>\n",
+          "description_source": "Sostén la barra a la anchura de los hombros, con la espalda recta, los hombros ligeramente hacia atrás y los brazos estirados. Flexiona los brazos y levanta la pesa con un movimiento rápido. Sin pausa, baja la barra con un movimiento lento y controlado.\nNo balancees el cuerpo durante el ejercicio; todo el trabajo lo realizan los bíceps, que son los únicos músculos que deben moverse (presta atención a los codos).",
+          "created": "2025-09-09T17:38:03.251511+02:00",
+          "language": 4,
+          "aliases": [],
+          "notes": [],
+          "license": 2,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "admin",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "admin"
+          ]
+        },
+        {
+          "id": 1170,
+          "uuid": "b7e14e98-02ec-466c-b620-7564d49f39c2",
+          "name": "Curl con bilanciere",
+          "exercise": 91,
+          "description": "<p>Curl con bilanciereCurl con bilanciere</p>\n",
+          "description_source": "Curl con bilanciereCurl con bilanciere",
+          "created": "2023-08-06T10:17:17.349574+02:00",
+          "language": 13,
+          "aliases": [],
+          "notes": [],
+          "license": 1,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "wger.de",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "wger.de",
+            "rlamarca"
+          ]
+        },
+        {
+          "id": 2888,
+          "uuid": "65146b11-f9be-44d3-a648-87809ea285e2",
+          "name": "Rosca direta com barra reta",
+          "exercise": 91,
+          "description": "<p>Segure a barra na largura dos ombros, pois as costas estão retas, os ombros ligamente para trás e os braços estão armazenados. Dobre os braços, levantando o peso, com um movimento rápido. Sem fazer uma pausa, baixar a barra com um movimento lento e controlado.</p>\n<p>Não dê seu corpo equilibrar durante o exercício, todo o trabalho é feito pelos bíceps, que são os humanos múltiplos que devem se mover (preste atenção aos cotovelos).</p>\n",
+          "description_source": "Segure a barra na largura dos ombros, pois as costas estão retas, os ombros ligamente para trás e os braços estão armazenados. Dobre os braços, levantando o peso, com um movimento rápido. Sem fazer uma pausa, baixar a barra com um movimento lento e controlado.\n\nNão dê seu corpo equilibrar durante o exercício, todo o trabalho é feito pelos bíceps, que são os humanos múltiplos que devem se mover (preste atenção aos cotovelos).",
+          "created": "2025-12-18T21:51:06.031705+01:00",
+          "language": 7,
+          "aliases": [],
+          "notes": [],
+          "license": 2,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "roneydya",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "roneydya"
+          ]
+        },
+        {
+          "id": 5252,
+          "uuid": "e4c0bdb8-4f36-4421-833c-7d94dd83ea50",
+          "name": "Згинання рук зі штангою на біцепс",
+          "exercise": 91,
+          "description": "<p>Вихідне положення:</p>\n<p>Встаньте рівно, поставте стопи на ширині плечей для стабільної опори.\nВізьміться за гриф штанги хватом знизу (долонями догори) приблизно на ширині плечей.\nОпустіть штангу вниз на прямі руки, тримаючи лікті близько до тулуба.\nНапружте м'язи кору, розправте плечі та спрямуйте погляд прямо перед собою.</p>\n<p>Рух:</p>\n<p>Підніміть штангу вгору по дугоподібній траєкторії на видиху суто силою біцепсів.\nТримайте лікті нерухомими та притиснутими до боків корпусу, не виводячи їх уперед.\nЗробіть коротку паузу в кінцевій точці амплітуди, максимально напружуючи біцепси.</p>\n<p>Повернення:</p>\n<p>Опустіть штангу на вдиху плавно, повільно та підконтрольно у вихідне положення.\nЧиніть опір вазі обтяження під час реверсу, повністю виключаючи силу тяжіння.\nЗалиште лікті у нижній точці мінімально м'якими, не блокуючи суглоби до кінця.</p>\n",
+          "description_source": "Вихідне положення:\n\n\n\nВстаньте рівно, поставте стопи на ширині плечей для стабільної опори.\nВізьміться за гриф штанги хватом знизу (долонями догори) приблизно на ширині плечей.\nОпустіть штангу вниз на прямі руки, тримаючи лікті близько до тулуба.\nНапружте м'язи кору, розправте плечі та спрямуйте погляд прямо перед собою.\n\n\nРух:\n\n\n\nПідніміть штангу вгору по дугоподібній траєкторії на видиху суто силою біцепсів.\nТримайте лікті нерухомими та притиснутими до боків корпусу, не виводячи їх уперед.\nЗробіть коротку паузу в кінцевій точці амплітуди, максимально напружуючи біцепси.\n\n\nПовернення:\n\n\n\nОпустіть штангу на вдиху плавно, повільно та підконтрольно у вихідне положення.\nЧиніть опір вазі обтяження під час реверсу, повністю виключаючи силу тяжіння.\nЗалиште лікті у нижній точці мінімально м'якими, не блокуючи суглоби до кінця.",
+          "created": "2026-10-18T20:03:18.563598+02:00",
+          "language": 15,
+          "aliases": [
+            {
+              "id": 1011,
+              "uuid": "16558c74-c04a-49ec-afe9-ea3b3db2ddfa",
+              "alias": "підйом штанги на біцепс стоячи"
+            },
+            {
+              "id": 1012,
+              "uuid": "245b1106-865f-4edf-8228-d6b172e06371",
+              "alias": "згинання рук на біцепс стоячи"
+            }
+          ],
+          "notes": [
+            {
+              "id": 1119,
+              "uuid": "c85d683f-e752-48bf-99aa-138b39f7a82f",
+              "translation": 5252,
+              "comment": "Повністю уникайте розгойдування тіла (читингу) та інерції."
+            },
+            {
+              "id": 1120,
+              "uuid": "8faf6101-1745-4433-9680-54e7fe21fe3a",
+              "translation": 5252,
+              "comment": "Рух має відбуватися виключно у ліктьових суглобах."
+            },
+            {
+              "id": 1121,
+              "uuid": "52e4c6be-0781-44d4-bf44-8a605f0851ce",
+              "translation": 5252,
+              "comment": "Тримайте зап'ястя потужними та рівними"
+            },
+            {
+              "id": 1122,
+              "uuid": "47b94f19-2c7b-41c3-8e32-9a1171203ced",
+              "translation": 5252,
+              "comment": "Не дозволяйте зап'ястям загинатися всередину під час підйому або вигинатися назад під вагою."
+            },
+            {
+              "id": 1123,
+              "uuid": "8919b4c2-55ca-4c7a-8ab6-693066fe771d",
+              "translation": 5252,
+              "comment": "Працюйте в повну амплітуду, розтягуючи м'яз у нижній точці та повністю скорочуючи його у верхній без зміщення ліктів."
+            }
+          ],
+          "license": 2,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "aom44ja6w@mozmail.com",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "aom44ja6w@mozmail.com"
+          ]
+        }
+      ],
+      "variation_group": "64eb89c6-5c4f-4a1f-a011-e5c2b663f2db",
+      "videos": [
+        {
+          "id": 130,
+          "uuid": "1dc0dbef-ae06-4938-991a-65c24cde5c38",
+          "exercise": 91,
+          "video": "https://wger.de/media/exercise-video/91/1dc0dbef-ae06-4938-991a-65c24cde5c38.mp4",
+          "is_main": false,
+          "size": 11942422,
+          "duration": "17.88",
+          "width": 1920,
+          "height": 1080,
+          "codec": "h264",
+          "codec_long": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+          "license": 2,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "Goulart",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "Goulart"
+          ]
+        },
+        {
+          "id": 131,
+          "uuid": "116bd377-03f1-4cbb-b766-0e7b71fedc77",
+          "exercise": 91,
+          "video": "https://wger.de/media/exercise-video/91/116bd377-03f1-4cbb-b766-0e7b71fedc77.mp4",
+          "is_main": false,
+          "size": 7677901,
+          "duration": "11.24",
+          "width": 1920,
+          "height": 1080,
+          "codec": "h264",
+          "codec_long": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+          "license": 2,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "Goulart",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "Goulart"
+          ]
+        },
+        {
+          "id": 225,
+          "uuid": "0a3abb12-a716-490b-94b9-990cd7fc62a0",
+          "exercise": 91,
+          "video": "https://wger.de/media/exercise-video/91/0a3abb12-a716-490b-94b9-990cd7fc62a0.mp4",
+          "is_main": false,
+          "size": 8343798,
+          "duration": "12.35",
+          "width": 1920,
+          "height": 1080,
+          "codec": "h264",
+          "codec_long": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+          "license": 2,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "Goulart",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "Goulart"
+          ]
+        }
+      ],
+      "author_history": [
+        "wger.de"
+      ],
+      "total_authors_history": [
+        "wger.de",
+        "rlamarca",
+        "Goulart",
+        "aom44ja6w@mozmail.com",
+        "admin",
+        "roneydya"
+      ]
+    },
+    {
+      "id": 92,
+      "uuid": "1ae6a28d-10e7-4ecf-af4f-905f8193e2c6",
+      "created": "2023-08-06T10:17:17.422900+02:00",
+      "last_update": "2024-01-17T11:21:59.622804+01:00",
+      "last_update_global": "2026-11-28T00:12:30.419263+01:00",
+      "category": {
+        "id": 8,
+        "name": "Arms"
+      },
+      "muscles": [
+        {
+          "id": 1,
+          "name": "Biceps brachii",
+          "name_en": "Biceps",
+          "is_front": true,
+          "image_url_main": "https://wger.de/static/images/muscles/main/muscle-1.8790f8a0b3b9.svg",
+          "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-1.e08c58a194b9.svg"
+        }
+      ],
+      "muscles_secondary": [
+        {
+          "id": 13,
+          "name": "Brachialis",
+          "name_en": "",
+          "is_front": true,
+          "image_url_main": "https://wger.de/static/images/muscles/main/muscle-13.3fd85231b089.svg",
+          "image_url_secondary": "https://wger.de/static/images/muscles/secondary/muscle-13.0a7e5d52821b.svg"
+        }
+      ],
+      "equipment": [
+        {
+          "id": 3,
+          "name": "Dumbbell"
+        }
+      ],
+      "license": {
+        "id": 1,
+        "full_name": " Creative Commons Attribution Share Alike 3",
+        "short_name": "CC-BY-SA 3",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+      },
+      "license_author": "wger.de",
+      "images": [
+        {
+          "id": 23,
+          "uuid": "ca71df8e-a6d6-453f-a25a-f4cebae3b970",
+          "exercise": 92,
+          "exercise_uuid": "1ae6a28d-10e7-4ecf-af4f-905f8193e2c6",
+          "image": "https://wger.de/media/exercise-images/81/Biceps-curl-1.png",
+          "thumbnails": {
+            "small": "https://wger.de/media/exercise-images/81/Biceps-curl-1.png.200x200_q85.png",
+            "medium": "https://wger.de/media/exercise-images/81/Biceps-curl-1.png.400x400_q85.png"
+          },
+          "is_main": true,
+          "style": "1",
+          "license": 1,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "Everkinetic",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [],
+          "is_ai_generated": false
+        },
+        {
+          "id": 24,
+          "uuid": "13fbda16-5ef6-4f48-b58c-954c3078001c",
+          "exercise": 92,
+          "exercise_uuid": "1ae6a28d-10e7-4ecf-af4f-905f8193e2c6",
+          "image": "https://wger.de/media/exercise-images/81/Biceps-curl-2.png",
+          "thumbnails": {
+            "small": "https://wger.de/media/exercise-images/81/Biceps-curl-2.png.200x200_q85.png",
+            "medium": "https://wger.de/media/exercise-images/81/Biceps-curl-2.png.400x400_q85.png"
+          },
+          "is_main": false,
+          "style": "1",
+          "license": 1,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "Everkinetic",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [],
+          "is_ai_generated": false
+        }
+      ],
+      "translations": [
+        {
+          "id": 81,
+          "uuid": "48a59aa8-4568-409c-8afe-f8cb99c558ea",
+          "name": "Biceps Curls With Dumbbell",
+          "exercise": 92,
+          "description": "<p>Hold two dumbbells, the arms are streched, the hands are on your side, the palms face inwards. Bend the arms and bring the weight with a fast movement up. At the same time, rotate your arms by 90 degrees at the very beginning of the movement. At the highest point, rotate a little the weights further outwards. Without a pause, bring them down, slowly.</p>\n<p>Don't allow your body to swing during the exercise, all work is done by the biceps, which are the only mucles that should move (pay attention to the elbows).</p>\n",
+          "description_source": "Hold two dumbbells, the arms are streched, the hands are on your side, the palms face inwards. Bend the arms and bring the weight with a fast movement up. At the same time, rotate your arms by 90 degrees at the very beginning of the movement. At the highest point, rotate a little the weights further outwards. Without a pause, bring them down, slowly.\n\nDon't allow your body to swing during the exercise, all work is done by the biceps, which are the only mucles that should move (pay attention to the elbows).",
+          "created": "2023-08-06T10:17:17.349574+02:00",
+          "language": 2,
+          "aliases": [],
+          "notes": [
+            {
+              "id": 302,
+              "uuid": "17e2f36d-49f7-402e-a1d7-3fdcd4ce9d04",
+              "translation": 81,
+              "comment": "Fluid movements with no pauses at the top or the bottom"
+            }
+          ],
+          "license": 1,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "wger.de",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "wger.de"
+          ]
+        },
+        {
+          "id": 26,
+          "uuid": "8cbbffcc-1989-43de-9200-03869480398c",
+          "name": "Bizeps KH-Curls",
+          "exercise": 92,
+          "description": "<p>Halte zwei Kurzhantel mit ausgestreckten Armen neben dem Körper, die Handflächen zeigen nach innen. Beuge die Arme und brige die Hanteln mit einer schnellen Bewegung nach oben wobei sie gleichzeitig um 90 Grad gedreht werden. Am höchsten Punkt kann man die Hanteln ganz leicht weiter nach außen drehen. Ohne Pause wird das Gewicht nun kontrolliert nach unten gebracht. Beachte, dass die Bewegung nach oben schneller ist als nach unten.</p>\n<p>Während des Bewegungablaufs darf der Körper nicht mitschwingen. Die Ellenbogen bleiben dabei immer an der Stelle.</p>\n",
+          "description_source": "Halte zwei Kurzhantel mit ausgestreckten Armen neben dem Körper, die Handflächen zeigen nach innen. Beuge die Arme und brige die Hanteln mit einer schnellen Bewegung nach oben wobei sie gleichzeitig um 90 Grad gedreht werden. Am höchsten Punkt kann man die Hanteln ganz leicht weiter nach außen drehen. Ohne Pause wird das Gewicht nun kontrolliert nach unten gebracht. Beachte, dass die Bewegung nach oben schneller ist als nach unten.\n\nWährend des Bewegungablaufs darf der Körper nicht mitschwingen. Die Ellenbogen bleiben dabei immer an der Stelle.",
+          "created": "2023-08-06T10:17:17.349574+02:00",
+          "language": 1,
+          "aliases": [],
+          "notes": [],
+          "license": 1,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "wger.de",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "wger.de"
+          ]
+        },
+        {
+          "id": 4816,
+          "uuid": "0513d37f-0461-41d2-83ea-24f832bb3c39",
+          "name": "Curl biceps avec haltères",
+          "exercise": 92,
+          "description": "<p>Tenez deux haltères, les bras tendus, les mains le long du corps, les paumes tournées vers l'intérieur. Fléchissez les bras et montez la charge d'un mouvement rapide. En même temps, effectuez une rotation des bras de 90 degrés dès le tout début du mouvement. Au point le plus haut, tournez légèrement les charges davantage vers l'extérieur. Sans pause, redescendez-les lentement.</p>\n<p>Ne laissez pas votre corps se balancer pendant l'exercice : tout le travail est effectué par les biceps, qui sont les seuls muscles qui doivent bouger (faites attention aux coudes).</p>\n",
+          "description_source": "Tenez deux haltères, les bras tendus, les mains le long du corps, les paumes tournées vers l'intérieur. Fléchissez les bras et montez la charge d'un mouvement rapide. En même temps, effectuez une rotation des bras de 90 degrés dès le tout début du mouvement. Au point le plus haut, tournez légèrement les charges davantage vers l'extérieur. Sans pause, redescendez-les lentement.\n\nNe laissez pas votre corps se balancer pendant l'exercice : tout le travail est effectué par les biceps, qui sont les seuls muscles qui doivent bouger (faites attention aux coudes).",
+          "created": "2026-06-19T18:46:17.165259+02:00",
+          "language": 12,
+          "aliases": [],
+          "notes": [],
+          "license": 2,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "wger.de",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "wger.de"
+          ]
+        },
+        {
+          "id": 2051,
+          "uuid": "a3ed40fb-83d3-4901-889f-6bba313e8c80",
+          "name": "Curl de bíceps con mancuerna",
+          "exercise": 92,
+          "description": "<p>Sujeta dos pesas, los brazos estirados, las manos a los lados, las palmas hacia dentro. Flexiona los brazos y sube el peso con un movimiento rápido. Al mismo tiempo, gira los brazos 90 grados al principio del movimiento. En el punto más alto, gira un poco las pesas hacia fuera. Sin pausa, bájalas lentamente.No permitas que tu cuerpo se balancee durante el ejercicio, todo el trabajo lo realizan los bíceps, que son los únicos músculos que deben moverse (presta atención a los codos).</p>\n",
+          "description_source": "Sujeta dos pesas, los brazos estirados, las manos a los lados, las palmas hacia dentro. Flexiona los brazos y sube el peso con un movimiento rápido. Al mismo tiempo, gira los brazos 90 grados al principio del movimiento. En el punto más alto, gira un poco las pesas hacia fuera. Sin pausa, bájalas lentamente.No permitas que tu cuerpo se balancee durante el ejercicio, todo el trabajo lo realizan los bíceps, que son los únicos músculos que deben moverse (presta atención a los codos).",
+          "created": "2023-08-06T10:17:17.349574+02:00",
+          "language": 4,
+          "aliases": [],
+          "notes": [],
+          "license": 1,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "wger.de",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "wger.de",
+            "colundrum"
+          ]
+        },
+        {
+          "id": 2234,
+          "uuid": "4b929354-5515-4302-a78a-59db9f84a15e",
+          "name": "Curl per Bicipiti con Manubrio",
+          "exercise": 92,
+          "description": "<p>Impugnare due manubri, le braccia sono distese, le mani sono sul fianco, i palmi rivolti verso l'interno. Piegare le braccia e portare il peso con un movimento veloce verso l'alto. Allo stesso tempo, ruotate le braccia di 90 gradi all'inizio del movimento. Nel punto più alto, ruotate un po' i pesi verso l'esterno. Senza fare pause, riportateli giù, lentamente.\nNon lasciate che il corpo oscilli durante l'esercizio, tutto il lavoro è svolto dai bicipiti, che sono gli unici muscoli che devono muoversi (fate attenzione ai gomiti).</p>\n",
+          "description_source": "Impugnare due manubri, le braccia sono distese, le mani sono sul fianco, i palmi rivolti verso l'interno. Piegare le braccia e portare il peso con un movimento veloce verso l'alto. Allo stesso tempo, ruotate le braccia di 90 gradi all'inizio del movimento. Nel punto più alto, ruotate un po' i pesi verso l'esterno. Senza fare pause, riportateli giù, lentamente.\nNon lasciate che il corpo oscilli durante l'esercizio, tutto il lavoro è svolto dai bicipiti, che sono gli unici muscoli che devono muoversi (fate attenzione ai gomiti).",
+          "created": "2024-04-04T14:23:29.149881+02:00",
+          "language": 13,
+          "aliases": [],
+          "notes": [],
+          "license": 2,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "FEFFO",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "FEFFO"
+          ]
+        },
+        {
+          "id": 5268,
+          "uuid": "65f4195b-4a07-436b-b547-9acf71370a94",
+          "name": "Rosca direta com halteres",
+          "exercise": 92,
+          "description": "<p>Segure dois halteres com os braços estendidos, as mãos ao lado do corpo e as palmas voltadas para dentro. Flexione os braços e leve o peso para cima com um movimento rápido. Ao mesmo tempo, gire os braços 90 graus logo no início do movimento. No ponto mais alto, gire um pouco mais os pesos para fora. Sem pausa, desça lentamente.</p>\n<p>Não deixe o corpo balançar durante o exercício: todo o trabalho é do bíceps, o único músculo que deve se mover, com atenção aos cotovelos.</p>\n",
+          "description_source": "Segure dois halteres com os braços estendidos, as mãos ao lado do corpo e as palmas voltadas para dentro. Flexione os braços e leve o peso para cima com um movimento rápido. Ao mesmo tempo, gire os braços 90 graus logo no início do movimento. No ponto mais alto, gire um pouco mais os pesos para fora. Sem pausa, desça lentamente.\n\nNão deixe o corpo balançar durante o exercício: todo o trabalho é do bíceps, o único músculo que deve se mover, com atenção aos cotovelos.",
+          "created": "2026-10-24T15:57:27.756217+02:00",
+          "language": 7,
+          "aliases": [],
+          "notes": [],
+          "license": 2,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "jptjptjptjpt",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "jptjptjptjpt"
+          ]
+        }
+      ],
+      "variation_group": "674f258e-60c5-4c94-8495-cd918aabea77",
+      "videos": [
+        {
+          "id": 224,
+          "uuid": "4b2bd6aa-6104-48c1-a7db-4a333dc2aff0",
+          "exercise": 92,
+          "video": "https://wger.de/media/exercise-video/92/4b2bd6aa-6104-48c1-a7db-4a333dc2aff0.mp4",
+          "is_main": false,
+          "size": 5874045,
+          "duration": "10.93",
+          "width": 1920,
+          "height": 1080,
+          "codec": "h264",
+          "codec_long": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+          "license": 2,
+          "license_title": "",
+          "license_object_url": "",
+          "license_author": "Goulart",
+          "license_author_url": "",
+          "license_derivative_source_url": "",
+          "author_history": [
+            "Goulart"
+          ]
+        }
+      ],
+      "author_history": [
+        "wger.de"
+      ],
+      "total_authors_history": [
+        "wger.de",
+        "colundrum",
+        "jptjptjptjpt",
+        "Goulart",
+        "FEFFO"
+      ]
+    }
+  ]
+}

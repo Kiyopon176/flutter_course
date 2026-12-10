@@ -1,0 +1,237 @@
+{
+  "info": {
+    "name": "Campus Gym (final project)",
+    "description": "The week-12 Postman evidence. Screenshot each response into docs/postman/. Set the collection variable mockapiHost to your MockAPI project host (no scheme) before sending.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "mockapiHost",
+      "value": "REPLACE_WITH_YOUR_PROJECT.mockapi.io"
+    }
+  ],
+  "item": [
+    {
+      "name": "Catalogue — wger",
+      "item": [
+        {
+          "name": "wger_list",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://wger.de/api/v2/exerciseinfo/?limit=20&offset=0",
+            "description": "count / next / results[] with nested category, muscles, equipment, translations."
+          }
+        },
+        {
+          "name": "wger_page2",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://wger.de/api/v2/exerciseinfo/?limit=20&offset=20",
+            "description": "The API's own paging (F4: infinite scroll)."
+          }
+        },
+        {
+          "name": "wger_category",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://wger.de/api/v2/exerciseinfo/?limit=20&offset=0&category=11",
+            "description": "Server-side filter by category (Chest)."
+          }
+        },
+        {
+          "name": "wger_categories",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://wger.de/api/v2/exercisecategory/",
+            "description": ""
+          }
+        },
+        {
+          "name": "wger_404",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://wger.de/api/v2/exerciseinfo/9999999/",
+            "description": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "Workouts — MockAPI (CRUD)",
+      "item": [
+        {
+          "name": "mockapi_list",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://{{mockapiHost}}/api/v1/workouts?page=1&limit=20",
+            "description": ""
+          }
+        },
+        {
+          "name": "mockapi_create",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://{{mockapiHost}}/api/v1/workouts",
+            "description": "Expect 201 Created; weightKg null for bodyweight.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"date\": \"2026-12-10\",\n  \"title\": \"Push day\",\n  \"durationMin\": 55,\n  \"note\": null,\n  \"photo\": null,\n  \"entries\": [\n    {\n      \"exerciseId\": 73,\n      \"reps\": 8,\n      \"weightKg\": 60,\n      \"order\": 1\n    },\n    {\n      \"exerciseId\": 73,\n      \"reps\": 8,\n      \"weightKg\": 62.5,\n      \"order\": 2\n    },\n    {\n      \"exerciseId\": 194,\n      \"reps\": 12,\n      \"weightKg\": null,\n      \"order\": 3\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "mockapi_get",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://{{mockapiHost}}/api/v1/workouts/1",
+            "description": ""
+          }
+        },
+        {
+          "name": "mockapi_update",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://{{mockapiHost}}/api/v1/workouts/1",
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Push day (heavy)\",\n  \"durationMin\": 60\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "mockapi_delete",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://{{mockapiHost}}/api/v1/workouts/1",
+            "description": ""
+          }
+        },
+        {
+          "name": "mockapi_404",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://{{mockapiHost}}/api/v1/workouts/999999",
+            "description": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sign-in — dummyjson",
+      "item": [
+        {
+          "name": "dummyjson_login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "https://dummyjson.com/auth/login",
+            "description": "Blur the accessToken in the screenshot.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"emilys\",\n  \"password\": \"emilyspass\",\n  \"expiresInMins\": 60\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

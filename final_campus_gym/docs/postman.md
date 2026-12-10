@@ -1,13 +1,19 @@
-# Postman screenshots (week 12)
+# Postman evidence — Campus Gym
 
-Save each response as a screenshot in `docs/postman/` before any feature code.
+Both APIs are documented before any Dart is written (brief, section 1).
 
-| File | Request | Shows |
-|---|---|---|
-| `wger_list.png` | `GET https://wger.de/api/v2/exerciseinfo/?limit=20&offset=0` | `count`, `next`, nested `category`, `muscles`, `equipment`, `translations` |
-| `wger_category.png` | `GET https://wger.de/api/v2/exerciseinfo/?limit=20&category=11` | the server-side filter |
-| `wger_404.png` | `GET https://wger.de/api/v2/exerciseinfo/9999999/` | a real 404 |
-| `mockapi_list.png` | `GET https://<project>.mockapi.io/api/v1/workouts` | the collection with nested `entries` |
-| `mockapi_create.png` | `POST …/workouts` with a JSON body | `201 Created` |
-| `mockapi_delete.png` | `DELETE …/workouts/1` | `200` |
-| `dummyjson_login.png` | `POST https://dummyjson.com/auth/login` | the JWT (blur it) |
+## How to make the screenshots (5 minutes)
+
+1. Postman → **Import** → [postman/collection.postman_collection.json](postman/collection.postman_collection.json).
+2. Collection → **Variables** → set `mockapiHost` to the MockAPI project host
+   (no `https://`), the same one as in `env/dev.json`.
+3. Send each request in order and save a screenshot of the response as
+   `docs/postman/<request name>.png`: wger_list, wger_page2, wger_category, wger_categories, wger_404, mockapi_list / create / get / update / delete / 404, dummyjson_login.
+4. Blur the `accessToken` / `refreshToken` in the login screenshot.
+
+## Already captured without Postman
+
+[postman/responses/](postman/responses/) holds the live responses of the
+public catalogue (method, URL and HTTP status on the first lines), fetched on
+2026-12-10. MockAPI and the login are not there: the first needs the project
+host, the second would put a token in git.

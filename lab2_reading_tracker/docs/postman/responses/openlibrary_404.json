@@ -1,0 +1,6 @@
+// GET https://openlibrary.org/works/OL0000000000W.json
+// HTTP 404
+{
+  "error": "notfound",
+  "key": "/works/OL0000000000W"
+}

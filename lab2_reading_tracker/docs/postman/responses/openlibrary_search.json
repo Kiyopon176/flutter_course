@@ -1,0 +1,49 @@
+// GET https://openlibrary.org/search.json?q=dune&subject=science_fiction&fields=key,title,author_name,first_publish_year,cover_i,number_of_pages_median,ratings_average,edition_count&limit=30
+// HTTP 200
+{
+  "numFound": 134,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 134,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "dune",
+  "offset": null,
+  "docs": [
+    {
+      "author_name": [
+        "Frank Herbert"
+      ],
+      "cover_i": 11481354,
+      "edition_count": 155,
+      "first_publish_year": 1965,
+      "key": "/works/OL893414W",
+      "number_of_pages_median": 605,
+      "title": "Dune",
+      "ratings_average": 4.3205943
+    },
+    {
+      "author_name": [
+        "Frank Herbert"
+      ],
+      "cover_i": 980253,
+      "edition_count": 101,
+      "first_publish_year": 1969,
+      "key": "/works/OL893461W",
+      "number_of_pages_median": 279,
+      "title": "Dune Messiah",
+      "ratings_average": 3.9013157
+    },
+    {
+      "author_name": [
+        "Frank Herbert"
+      ],
+      "cover_i": 6976407,
+      "edition_count": 77,
+      "first_publish_year": 1976,
+      "key": "/works/OL893516W",
+      "number_of_pages_median": 504,
+      "title": "Children of Dune",
+      "ratings_average": 4.0
+    }
+  ]
+}

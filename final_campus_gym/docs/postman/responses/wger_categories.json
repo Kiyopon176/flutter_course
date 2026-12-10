@@ -1,0 +1,21 @@
+// GET https://wger.de/api/v2/exercisecategory/
+// HTTP 200
+{
+  "count": 8,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 10,
+      "name": "Abs"
+    },
+    {
+      "id": 8,
+      "name": "Arms"
+    },
+    {
+      "id": 12,
+      "name": "Back"
+    }
+  ]
+}
