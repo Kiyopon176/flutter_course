@@ -1,3 +1,5 @@
+import 'package:flutter/foundation.dart';
+
 // The only file in lib/ that calls fromEnvironment (R41).
 //
 // Values are baked in at build time with --dart-define or
@@ -18,6 +20,16 @@ abstract final class Env {
     'SHELF_HOST',
     defaultValue: 'example.mockapi.io',
   );
+
+  /// `https` (MockAPI) or `http` (local json-server, see mock_server/).
+  static const shelfScheme = String.fromEnvironment(
+    'SHELF_SCHEME',
+    defaultValue: 'https',
+  );
+
+  /// Plain http only in a debug build: a release always talks https,
+  /// whatever the env file says.
+  static bool get shelfSecure => !(kDebugMode && shelfScheme == 'http');
 
   /// Path of the shelf resource on [shelfHost].
   static const shelfPath = String.fromEnvironment(

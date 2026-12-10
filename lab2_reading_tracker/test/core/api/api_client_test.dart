@@ -95,6 +95,32 @@ void main() {
     });
   });
 
+  group('scheme', () {
+    test('https by default', () async {
+      Uri? sent;
+      final api = _client((r) async {
+        sent = r.url;
+        return http.Response('[]', 200);
+      });
+      await api.get('/shelf');
+      expect(sent?.scheme, 'https');
+    });
+
+    test('secure: false talks plain http to a local mock, port kept', () async {
+      Uri? sent;
+      final api = ApiClient(
+        MockClient((r) async {
+          sent = r.url;
+          return http.Response('[]', 200);
+        }),
+        host: '10.0.2.2:3000',
+        secure: false,
+      );
+      await api.get('/shelf');
+      expect(sent.toString(), 'http://10.0.2.2:3000/shelf');
+    });
+  });
+
   group('Authorization header', () {
     test('is added from SecureStore when a token is stored', () async {
       FlutterSecureStorage.setMockInitialValues({'auth_token': 'abc'});

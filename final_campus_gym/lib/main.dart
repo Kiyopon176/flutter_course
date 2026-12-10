@@ -71,7 +71,12 @@ _Repositories _http(SecureStore store, Directory documents) {
     ),
     // Our own backend: the only client that sends Authorization: Bearer.
     workouts: HttpWorkoutRepository(
-      ApiClient(client, host: Env.workoutsHost, store: store),
+      ApiClient(
+        client,
+        host: Env.workoutsHost,
+        store: store,
+        secure: Env.workoutsSecure,
+      ),
       path: Env.workoutsPath,
     ),
   );

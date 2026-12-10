@@ -1,0 +1,8 @@
+{
+  "ENV": "local",
+  "CATALOGUE_HOST": "openlibrary.org",
+  "SHELF_HOST": "10.0.2.2:3000",
+  "SHELF_PATH": "/shelf",
+  "SHELF_SCHEME": "http",
+  "AUTH_HOST": "dummyjson.com"
+}

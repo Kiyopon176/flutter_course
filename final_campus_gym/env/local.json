@@ -1,0 +1,8 @@
+{
+  "ENV": "local",
+  "CATALOGUE_HOST": "wger.de",
+  "WORKOUTS_HOST": "10.0.2.2:3000",
+  "WORKOUTS_PATH": "/workouts",
+  "WORKOUTS_SCHEME": "http",
+  "AUTH_HOST": "dummyjson.com"
+}

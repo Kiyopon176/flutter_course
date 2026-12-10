@@ -82,7 +82,12 @@ _Repositories _http(SecureStore store, Directory documents) {
     ),
     // Our own backend: the only client that sends Authorization: Bearer.
     shelf: HttpShelfRepository(
-      ApiClient(client, host: Env.shelfHost, store: store),
+      ApiClient(
+        client,
+        host: Env.shelfHost,
+        store: store,
+        secure: Env.shelfSecure,
+      ),
       path: Env.shelfPath,
     ),
   );

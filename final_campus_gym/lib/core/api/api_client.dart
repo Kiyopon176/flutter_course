@@ -21,6 +21,7 @@ class ApiClient {
     required this.host,
     SecureStore? store,
     this.timeout = const Duration(seconds: 10),
+    this.secure = true,
   }) : _store = store;
 
   final http.Client _client;
@@ -29,6 +30,11 @@ class ApiClient {
 
   /// The one place the timeout lives (defence task 3).
   final Duration timeout;
+
+  /// false only for a local mock server (json-server) in a debug build:
+  /// `Env` refuses plain http in release, and the debug manifest allows
+  /// cleartext for the local hosts only.
+  final bool secure;
 
   Future<Object?> get(String path, {Map<String, String>? query}) =>
       _send('GET', path, query: query, expect: const {200});
@@ -52,7 +58,9 @@ class ApiClient {
     Object? body,
     required Set<int> expect,
   }) async {
-    final uri = Uri.https(host, path, query);
+    final uri = secure
+        ? Uri.https(host, path, query)
+        : Uri.http(host, path, query);
     final request = http.Request(method, uri)
       ..headers.addAll(await _headers(hasBody: body != null));
     if (body != null) request.body = jsonEncode(body);
