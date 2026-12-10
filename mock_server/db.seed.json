@@ -1,0 +1,84 @@
+{
+  "shelf": [
+    {
+      "id": "1",
+      "workKey": "OL893414W",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "status": "reading",
+      "pagesRead": 120,
+      "totalPages": 412,
+      "rating": null,
+      "review": null,
+      "startedOn": "2026-12-01",
+      "finishedOn": null
+    },
+    {
+      "id": "2",
+      "workKey": "OL27448W",
+      "title": "The Lord of the Rings",
+      "author": "J.R.R. Tolkien",
+      "status": "finished",
+      "pagesRead": 1178,
+      "totalPages": 1178,
+      "rating": 5,
+      "review": "Long, worth it.",
+      "startedOn": "2026-10-02",
+      "finishedOn": "2026-11-20"
+    },
+    {
+      "id": "3",
+      "workKey": "",
+      "title": "Clean Architecture",
+      "author": "Robert C. Martin",
+      "status": "want",
+      "pagesRead": 0,
+      "totalPages": 432,
+      "rating": null,
+      "review": null,
+      "startedOn": "2026-12-09",
+      "finishedOn": null
+    }
+  ],
+  "workouts": [
+    {
+      "id": "1",
+      "date": "2026-12-01",
+      "title": "Push day",
+      "durationMin": 55,
+      "note": null,
+      "photo": null,
+      "entries": [
+        { "exerciseId": 73, "reps": 8, "weightKg": 55, "order": 1 },
+        { "exerciseId": 73, "reps": 8, "weightKg": 55, "order": 2 },
+        { "exerciseId": 194, "reps": 12, "weightKg": null, "order": 3 }
+      ]
+    },
+    {
+      "id": "2",
+      "date": "2026-12-04",
+      "title": "Legs",
+      "durationMin": 60,
+      "note": "Knees felt fine.",
+      "photo": null,
+      "entries": [
+        { "exerciseId": 111, "reps": 5, "weightKg": 80, "order": 1 },
+        { "exerciseId": 111, "reps": 5, "weightKg": 80, "order": 2 },
+        { "exerciseId": 119, "reps": 20, "weightKg": null, "order": 3 }
+      ]
+    },
+    {
+      "id": "3",
+      "date": "2026-12-08",
+      "title": "Push day",
+      "durationMin": 50,
+      "note": null,
+      "photo": null,
+      "entries": [
+        { "exerciseId": 73, "reps": 8, "weightKg": 60, "order": 1 },
+        { "exerciseId": 73, "reps": 6, "weightKg": 62.5, "order": 2 },
+        { "exerciseId": 123, "reps": 8, "weightKg": 35, "order": 3 }
+      ]
+    }
+  ]
+}
