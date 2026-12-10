@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- R42: our own icon. An open book in the 66dp safe zone of a 108dp
+     adaptive-icon canvas; also used as the Android 12 splash icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- left page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M29,39 C37,34.5 45.5,35 53,40 L53,73 C45.5,68.5 37,68 29,72 Z" />
+    <!-- right page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M79,39 C71,34.5 62.5,35 55,40 L55,73 C62.5,68.5 71,68 79,72 Z" />
+    <!-- bookmark ribbon -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M66,37 L72,36.5 L72,52 L69,49 L66,52 Z" />
+</vector>

@@ -1,0 +1,7 @@
+{
+  "ENV": "prod",
+  "CATALOGUE_HOST": "openlibrary.org",
+  "SHELF_HOST": "REPLACE_WITH_YOUR_PROJECT.mockapi.io",
+  "SHELF_PATH": "/api/v1/shelf",
+  "AUTH_HOST": "dummyjson.com"
+}
