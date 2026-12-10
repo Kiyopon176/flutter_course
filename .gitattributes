@@ -1,0 +1,6 @@
+# LF in the repo and in every checkout: tool/check_layers.sh must run with sh
+# on any machine, and dart format expects LF.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary
+*.jar binary
