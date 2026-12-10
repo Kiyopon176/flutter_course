@@ -1,0 +1,7 @@
+{
+  "ENV": "dev",
+  "CATALOGUE_HOST": "wger.de",
+  "WORKOUTS_HOST": "REPLACE_WITH_YOUR_PROJECT.mockapi.io",
+  "WORKOUTS_PATH": "/api/v1/workouts",
+  "AUTH_HOST": "dummyjson.com"
+}
